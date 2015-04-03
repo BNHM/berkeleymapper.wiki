@@ -2,7 +2,7 @@
 
 Here is the link to try:
 
-http://berkeleymappertest.berkeley.edu/index.html?tabfile=http://berkeleymappertest.berkeley.edu/schemas/ucjeps.txt&configfile=http://berkeleymappertest.berkeley.edu/schemas/ucjeps.xml
+http://berkeleymapper.berkeley.edu/index.html?tabfile=http://berkeleymapper.berkeley.edu/schemas/ucjeps.txt&configfile=http://berkeleymapper.berkeley.edu/schemas/ucjeps.xml
 
 # Details #
 
