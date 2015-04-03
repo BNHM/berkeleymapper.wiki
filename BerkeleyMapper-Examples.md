@@ -1,8 +1,14 @@
 # Introduction #
 
-Here is an example call to BerkeleyMapper.  Look at the structure of the files indicated by the "tabfile" and "configfile" URLs:
+Here are two example calls to BerkeleyMapper.  Look at the structure of the files indicated by the "tabfile" and "configfile" URLs.  
 
+**Consortium of California Herbaria
 http://berkeleymapper.berkeley.edu/index.html?tabfile=http://berkeleymapper.berkeley.edu/schemas/ucjeps.txt&configfile=http://berkeleymapper.berkeley.edu/schemas/ucjeps.xml
+**
+
+**Arctos: An example that uses a KML layer
+http://berkeleymappertest.berkeley.edu/index.html?tabfile=http://berkeleymappertest.berkeley.edu/schemas/arctos.txt&configfile=http://berkeleymappertest.berkeley.edu/schemas/arctos.xml
+**
 
 # Details #
 
@@ -20,6 +26,4 @@ http://berkeleymapper.berkeley.edu/schemas/ucjeps.txt
 
 http://berkeleymapper.berkeley.edu/schemas/ucjeps.xml
 
-**Another example that uses a KML layer**
 
-http://berkeleymappertest.berkeley.edu/index.html?tabfile=http://berkeleymappertest.berkeley.edu/schemas/arctos.txt&configfile=http://berkeleymappertest.berkeley.edu/schemas/arctos.xml
