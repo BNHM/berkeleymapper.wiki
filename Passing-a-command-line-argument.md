@@ -1,5 +1,10 @@
-For example,
+For example, the following parameter can be added:
 
-Add the following parameter to URL request/call to Berkeleymapper:
+pointDisplay={pointMarkersBlack|pointMarkersRed|pointMarkers|markers|none|markerclusteron}
 
-pointDisplay=pointMarkersBlack
+Add the following parameter to URL request/call to Berkeleymapper to set a particular marker type
+(markerclusteron is the marker clusterer and is the default):
+
+
+
+
