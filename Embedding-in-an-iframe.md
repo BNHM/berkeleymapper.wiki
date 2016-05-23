@@ -1,7 +1,3 @@
-# Introduction #
-
-Suppose you want a title bar for BerkeleyMapper.  You can do this by making an iframe.
-
 
 # Details #
 
