@@ -9,19 +9,16 @@ This file is specified in the calling URL by setting configfile=<some location>.
 <code>&lt;berkeleymapper&gt;</code>
 
 <h1>Metadata Section</h1>
-<code>&lt;metadata</code>
-
-<p>
-
-<table><thead><th><b>Element:</b></th><th><pre><mapwiki></pre></th></thead><tbody>
-<tr><td><b>Attributes:</b></td><td>organization,email</td></tr>
+<code>&lt;metadata&gt;</code>
+<table><thead><th><b>Element:</b></th><th>legendText</th></thead><tbody>
+<tr><td><b>Attributes:</b></td><td></td></tr>
 <tr><td><b>Repeatable:</b></td><td>No</td></tr>
-<tr><td><b>Example:</b></td><td><pre><mapwiki organization="Museum of Vertebrate Zoology" email="fredflintstone@aol.com" /></pre></td></tr>
-<tr><td><b>Description:</b></td><td>Instruct mapwiki calls to fill in default organization and email.</td></tr></tbody></table>
+<tr><td><b>Example:</b></td><td>Point locations are randomized within 5kilometers</td></tr>
+<tr><td><b>Description:</b></td><td>Display some custom header text above the legend.</td></tr></tbody></table>
 
 <p>
 
-<table><thead><th><b>Element:</b></th><th><pre><abstract></pre></th></thead><tbody>
+<table><thead><th><b>Element:</b></th><th>abstract</th></thead><tbody>
 <tr><td><b>Attributes:</b></td><td>None</td></tr>
 <tr><td><b>Repeatable:</b></td><td>No</td></tr>
 <tr><td><b>Example:</b></td><td><pre><abstract>GIS configuration file for MVZ query interface<br>
@@ -33,7 +30,7 @@ Unknown end tag for </abstract><br>
 
 <p>
 
-<table><thead><th><b>Element:</b></th><th><pre><mapkeyword></pre></th></thead><tbody>
+<table><thead><th><b>Element:</b></th><th>mapkeyword</th></thead><tbody>
 <tr><td><b>Attributes:</b></td><td>keyword</td></tr>
 <tr><td><b>Repeatable:</b></td><td>No</td></tr>
 <tr><td><b>Example:</b></td><td><pre><mapkeyword keyword="specimens"><br>
@@ -45,7 +42,7 @@ Unknown end tag for </mapkeyword><br>
 
 <p>
 
-<table><thead><th><b>Element:</b></th><th><pre><disclaimer></pre></th></thead><tbody>
+<table><thead><th><b>Element:</b></th><th>disclaimer</th></thead><tbody>
 <tr><td><b>Attributes:</b></td><td>  </td></tr>
 <tr><td><b>Repeatable:</b></td><td>No</td></tr>
 <tr><td><b>Example:</b></td><td><pre><disclaimer><![CDATA[Data records provided by ORNIS may be used by individual researchers or research groups, but they may not be repackaged, resold, or redistributed in any form without the express written consent of the original institution where those records are held.<p>Citations: ....(etc)]]><br>
@@ -57,7 +54,7 @@ Unknown end tag for </disclaimer><br>
 
 <p>
 
-<table><thead><th><b>Element:</b></th><th><pre><logo></pre></th></thead><tbody>
+<table><thead><th><b>Element:</b></th><th>logo></th></thead><tbody>
 <tr><td><b>Attributes:</b></td><td>img,url</td></tr>
 <tr><td><b>Repeatable:</b></td><td>Yes</td></tr>
 <tr><td><b>Example:</b></td><td><pre><logo img="http://moorea.berkeley.edu/sites/default/files/u4/gumpzen2_logo.gif" url="http://moorea.berkeley.edu/" /></pre></td></tr>
