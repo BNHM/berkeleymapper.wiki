@@ -21,11 +21,10 @@ This file is specified in the calling URL by setting configfile=<some location>.
 <table><thead><th><b>Element:</b></th><th>abstract</th></thead><tbody>
 <tr><td><b>Attributes:</b></td><td>None</td></tr>
 <tr><td><b>Repeatable:</b></td><td>No</td></tr>
-<tr><td><b>Example:</b></td><td><pre><abstract>GIS configuration file for MVZ query interface<br>
+<tr><td><b>Example:</b></td><td><abstract>GIS configuration file for MVZ query interface<br>
 <br>
-Unknown end tag for </abstract><br>
-<br>
-</pre></td></tr>
+Unknown end tag for </abstract>
+</td></tr>
 <tr><td><b>Description:</b></td><td>A more in-depth description of what the purpose of this application does for the group.</td></tr></tbody></table>
 
 <p>
@@ -33,11 +32,11 @@ Unknown end tag for </abstract><br>
 <table><thead><th><b>Element:</b></th><th>mapkeyword</th></thead><tbody>
 <tr><td><b>Attributes:</b></td><td>keyword</td></tr>
 <tr><td><b>Repeatable:</b></td><td>No</td></tr>
-<tr><td><b>Example:</b></td><td><pre><mapkeyword keyword="specimens"><br>
+<tr><td><b>Example:</b></td><td>
+<mapkeyword keyword="specimens"><br>
 <br>
-Unknown end tag for </mapkeyword><br>
-<br>
-</pre></td></tr>
+Unknown end tag for </mapkeyword>
+</td></tr>
 <tr><td><b>Description:</b></td><td>This specifies what we are mapping.  By default is specimens but if you put another word here, it will refer to the points as this word.</td></tr></tbody></table>
 
 <p>
@@ -45,11 +44,10 @@ Unknown end tag for </mapkeyword><br>
 <table><thead><th><b>Element:</b></th><th>disclaimer</th></thead><tbody>
 <tr><td><b>Attributes:</b></td><td>  </td></tr>
 <tr><td><b>Repeatable:</b></td><td>No</td></tr>
-<tr><td><b>Example:</b></td><td><pre><disclaimer><![CDATA[Data records provided by ORNIS may be used by individual researchers or research groups, but they may not be repackaged, resold, or redistributed in any form without the express written consent of the original institution where those records are held.<p>Citations: ....(etc)]]><br>
+<tr><td><b>Example:</b></td><td><disclaimer><![CDATA[Data records provided by ORNIS may be used by individual researchers or research groups, but they may not be repackaged, resold, or redistributed in any form without the express written consent of the original institution where those records are held.<p>Citations: ....(etc)]]><br>
 <br>
 Unknown end tag for </disclaimer><br>
-<br>
-</pre></td></tr>
+</td></tr>
 <tr><td><b>Description:</b></td><td>This is a user-supplied disclaimer to display when users are downloading data.  Make sure you use the CDATA syntax if you include HTML tags here.</td></tr></tbody></table>
 
 <p>
@@ -57,7 +55,7 @@ Unknown end tag for </disclaimer><br>
 <table><thead><th><b>Element:</b></th><th>logo></th></thead><tbody>
 <tr><td><b>Attributes:</b></td><td>img,url</td></tr>
 <tr><td><b>Repeatable:</b></td><td>Yes</td></tr>
-<tr><td><b>Example:</b></td><td><pre><logo img="http://moorea.berkeley.edu/sites/default/files/u4/gumpzen2_logo.gif" url="http://moorea.berkeley.edu/" /></pre></td></tr>
+<tr><td><b>Example:</b></td><td><logo img="http://moorea.berkeley.edu/sites/default/files/u4/gumpzen2_logo.gif" url="http://moorea.berkeley.edu/" /></td></tr>
 <tr><td><b>Description:</b></td><td>These tags will display logos and a link in the legend.</td></tr></tbody></table>
 
 <p>
