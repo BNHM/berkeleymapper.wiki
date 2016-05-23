@@ -1,5 +1,3 @@
-
-
 # Introduction #
 
 This file is specified in the calling URL by setting configfile=<some location>.  You may put this file on any URL.  Please validate your XML before putting a configfile into place and testing it.  If you have any questions you may contact the administrator for assistance.
