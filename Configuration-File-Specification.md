@@ -12,6 +12,7 @@ This file is specified in the calling URL by setting configfile=<some location>.
 <code>&lt;metadata&gt;</code>
 
 |<b>Element:</b>|legendText|
+|----------|----------|
 |<b>Attributes:</b>||
 |<b>Repeatable:</b>|No|
 |<b>Example:</b>|Point locations are randomized within 5kilometers|
@@ -20,6 +21,7 @@ This file is specified in the calling URL by setting configfile=<some location>.
 <p>
 
 |<b>Element:</b>|abstract|
+|----------|----------|
 |<b>Attributes:</b>|None|
 |<b>Repeatable:</b>|No|
 |<b>Example:</b>|`<abstract>GIS configuration file for MVZ query interface<br>Unknown end tag for </abstract>`|
@@ -28,6 +30,7 @@ This file is specified in the calling URL by setting configfile=<some location>.
 <p>
 
 |<b>Element:</b>|disclaimer|
+|----------|----------|
 |<b>Attributes:</b>||
 |<b>Repeatable:</b>|No|
 |<b>Example:</b>|`<disclaimer><![CDATA[Data records provided by ORNIS may be used by individual researchers or research groups, but they may not be repackaged, resold, or redistributed in any form without the express written consent of the original institution where those records are held.<p>Citations: ....(etc)]]><br>Unknown end tag for </disclaimer>|
@@ -36,6 +39,7 @@ This file is specified in the calling URL by setting configfile=<some location>.
 <p>
 
 |<b>Element:</b>|logo|
+|----------|----------|
 |<b>Attributes:</b>|img,url|
 |<b>Repeatable:</b>|Yes|
 |<b>Example:</b>|`<logo img="http://moorea.berkeley.edu/sites/default/files/u4/gumpzen2_logo.gif" url="http://moorea.berkeley.edu/"/>`|
