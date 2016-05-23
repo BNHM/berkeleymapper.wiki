@@ -51,12 +51,13 @@ Unknown end tag for </disclaimer><br>
 <tr><td><b>Description:</b></td><td>This is a user-supplied disclaimer to display when users are downloading data.  Make sure you use the CDATA syntax if you include HTML tags here.</td></tr></tbody></table>
 
 <p>
-`<pre></pre>`
-<table><thead><th><b>Element:</b></th><th>logo</th></thead><tbody>
-<tr><td><b>Attributes:</b></td><td>img,url</td></tr>
-<tr><td><b>Repeatable:</b></td><td>Yes</td></tr>
-<tr><td>`<pre>`<b>Example:</b></td><td>`<logo img="http://moorea.berkeley.edu/sites/default/files/u4/gumpzen2_logo.gif" url="http://moorea.berkeley.edu/"/>`</td></tr>
-<tr><td><b>Description:</b></td><td>These tags will display logos and a link in the legend.</td></tr></tbody></table>
+
+|<b>Element:</b>|logo|
+|------|------|
+|<b>Attributes:</b>|img,url|
+|<b>Repeatable:</b>|Yes|
+|`<pre>`<b>Example:</b>|`<logo img="http://moorea.berkeley.edu/sites/default/files/u4/gumpzen2_logo.gif" url="http://moorea.berkeley.edu/"/>`|
+|<b>Description:</b>|These tags will display logos and a link in the legend.|
 
 <p>
 <code>&lt;/metadata&gt;</code>
