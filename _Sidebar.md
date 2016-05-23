@@ -1,7 +1,7 @@
 Home
 
 Getting Started:
-  * Examples
+  * [Examples](https://github.com/BNHM/berkeleymapper/wiki/Examples)
   * Configuration File Specification
   * Additional URL arguments
 
