@@ -10,53 +10,35 @@ This file is specified in the calling URL by setting configfile=<some location>.
 
 <h1>Metadata Section</h1>
 <code>&lt;metadata&gt;</code>
-<table><thead><th><b>Element:</b></th><th>legendText</th></thead><tbody>
-<tr><td><b>Attributes:</b></td><td></td></tr>
-<tr><td><b>Repeatable:</b></td><td>No</td></tr>
-<tr><td><b>Example:</b></td><td>Point locations are randomized within 5kilometers</td></tr>
-<tr><td><b>Description:</b></td><td>Display some custom header text above the legend.</td></tr></tbody></table>
+
+|<b>Element:</b>|legendText|
+|<b>Attributes:</b>||
+|<b>Repeatable:</b>|No|
+|<b>Example:</b>|Point locations are randomized within 5kilometers|
+|<b>Description:</b>|Display some custom header text above the legend.|
 
 <p>
 
-<table><thead><th><b>Element:</b></th><th>abstract</th></thead><tbody>
-<tr><td><b>Attributes:</b></td><td>None</td></tr>
-<tr><td><b>Repeatable:</b></td><td>No</td></tr>
-<tr><td><b>Example:</b></td><td><abstract>GIS configuration file for MVZ query interface<br>
-<br>
-Unknown end tag for </abstract>
-</td></tr>
-<tr><td><b>Description:</b></td><td>A more in-depth description of what the purpose of this application does for the group.</td></tr></tbody></table>
+|<b>Element:</b>|abstract|
+|<b>Attributes:</b>|None|
+|<b>Repeatable:</b>|No|
+|<b>Example:</b>|`<abstract>GIS configuration file for MVZ query interface<br>Unknown end tag for </abstract>`|
+|<b>Description:</b>|A more in-depth description of what the purpose of this application does for the group.|
 
 <p>
 
-<table><thead><th><b>Element:</b></th><th>mapkeyword</th></thead><tbody>
-<tr><td><b>Attributes:</b></td><td>keyword</td></tr>
-<tr><td><b>Repeatable:</b></td><td>No</td></tr>
-<tr><td><b>Example:</b></td><td>
-<mapkeyword keyword="specimens"><br>
-<br>
-Unknown end tag for </mapkeyword>
-</td></tr>
-<tr><td><b>Description:</b></td><td>This specifies what we are mapping.  By default is specimens but if you put another word here, it will refer to the points as this word.</td></tr></tbody></table>
-
-<p>
-
-<table><thead><th><b>Element:</b></th><th>disclaimer</th></thead><tbody>
-<tr><td><b>Attributes:</b></td><td>  </td></tr>
-<tr><td><b>Repeatable:</b></td><td>No</td></tr>
-<tr><td><b>Example:</b></td><td><disclaimer><![CDATA[Data records provided by ORNIS may be used by individual researchers or research groups, but they may not be repackaged, resold, or redistributed in any form without the express written consent of the original institution where those records are held.<p>Citations: ....(etc)]]><br>
-<br>
-Unknown end tag for </disclaimer><br>
-</td></tr>
-<tr><td><b>Description:</b></td><td>This is a user-supplied disclaimer to display when users are downloading data.  Make sure you use the CDATA syntax if you include HTML tags here.</td></tr></tbody></table>
+|<b>Element:</b>|disclaimer|
+|<b>Attributes:</b>||
+|<b>Repeatable:</b>|No|
+|<b>Example:</b>|`<disclaimer><![CDATA[Data records provided by ORNIS may be used by individual researchers or research groups, but they may not be repackaged, resold, or redistributed in any form without the express written consent of the original institution where those records are held.<p>Citations: ....(etc)]]><br>Unknown end tag for </disclaimer>|
+|<b>Description:</b>|This is a user-supplied disclaimer to display when users are downloading data.  Make sure you use the CDATA syntax if you include HTML tags here.|
 
 <p>
 
 |<b>Element:</b>|logo|
-|------|------|
 |<b>Attributes:</b>|img,url|
 |<b>Repeatable:</b>|Yes|
-|`<pre>`<b>Example:</b>|`<logo img="http://moorea.berkeley.edu/sites/default/files/u4/gumpzen2_logo.gif" url="http://moorea.berkeley.edu/"/>`|
+|<b>Example:</b>|`<logo img="http://moorea.berkeley.edu/sites/default/files/u4/gumpzen2_logo.gif" url="http://moorea.berkeley.edu/"/>`|
 |<b>Description:</b>|These tags will display logos and a link in the legend.|
 
 <p>
