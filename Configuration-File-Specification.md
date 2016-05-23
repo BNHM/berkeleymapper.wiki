@@ -55,7 +55,7 @@ Unknown end tag for </disclaimer><br>
 <table><thead><th><b>Element:</b></th><th>logo</th></thead><tbody>
 <tr><td><b>Attributes:</b></td><td>img,url</td></tr>
 <tr><td><b>Repeatable:</b></td><td>Yes</td></tr>
-<tr><td><b>Example:</b></td><td><pre lang="javascript"><code><logo img="http://moorea.berkeley.edu/sites/default/files/u4/gumpzen2_logo.gif" url="http://moorea.berkeley.edu/"/></code></td></tr>
+<tr><td><b>Example:</b></td><td>`<logo img="http://moorea.berkeley.edu/sites/default/files/u4/gumpzen2_logo.gif" url="http://moorea.berkeley.edu/"/>`</td></tr>
 <tr><td><b>Description:</b></td><td>These tags will display logos and a link in the legend.</td></tr></tbody></table>
 
 <p>
